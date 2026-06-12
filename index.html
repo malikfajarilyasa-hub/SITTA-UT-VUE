@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SITTA - Pemesanan Bahan Ajar UT</title>
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    <div id="app">
+      <header>
+        <h1>📚 SITTA UT</h1>
+
+        <p>Sistem Informasi Pemesanan dan Distribusi Bahan Ajar</p>
+      </header>
+
+      <nav>
+        <button @click="tab='stok'">Stok Bahan Ajar</button>
+
+        <button @click="tab='tracking'">Tracking DO</button>
+
+        <button @click="tab='order'">Pemesanan</button>
+      </nav>
+
+      <section v-show="tab==='stok'">
+        <ba-stock-table
+          :data="state.stok"
+          :upbjj-list="state.upbjjList"
+          :kategori-list="state.kategoriList"
+          @tambah-data="tambahData"
+          @hapus-data="hapusData"
+          @update-data="updateData"
+        >
+        </ba-stock-table>
+      </section>
+
+      <section v-show="tab==='tracking'">
+        <do-tracking
+          :data="state.tracking"
+          :paket="state.paket"
+          :ekspedisi="state.pengirimanList"
+        >
+        </do-tracking>
+      </section>
+
+      <section v-show="tab==='order'">
+        <order-form :paket="state.paket" :ekspedisi="state.pengirimanList">
+        </order-form>
+      </section>
+    </div>
+
+    <!-- TEMPLATE -->
+
+    <script type="text/x-template" id="tpl-stock"></script>
+
+    <script type="text/x-template" id="tpl-tracking"></script>
+
+    <script type="text/x-template" id="tpl-order"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+
+    <script src="js/services/api.js"></script>
+
+    <script src="js/components/status-badge.js"></script>
+    <script src="js/components/stok-table.js"></script>
+    <script src="js/components/do-tracking.js"></script>
+    <script src="js/components/order-form.js"></script>
+    <script src="js/components/app-modal.js"></script>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

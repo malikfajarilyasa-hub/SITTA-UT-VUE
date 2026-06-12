@@ -1,0 +1,551 @@
+/* ===============================
+   GLOBAL
+================================ */
+
+* {
+  box-sizing: border-box;
+
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+
+  background: #eef3f8;
+
+  color: #333;
+}
+
+#app {
+  width: 92%;
+
+  max-width: 1400px;
+
+  margin: auto;
+
+  padding-bottom: 50px;
+}
+
+/* ===============================
+ HEADER
+================================ */
+
+header {
+  margin-top: 25px;
+
+  padding: 35px;
+
+  border-radius: 25px;
+
+  background: linear-gradient(120deg, #0061ff, #60efff);
+
+  color: white;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  font-size: 35px;
+
+  margin-bottom: 10px;
+}
+
+/* ===============================
+ NAV
+================================ */
+
+nav {
+  display: flex;
+
+  gap: 15px;
+
+  margin: 25px 0;
+}
+
+nav button {
+  flex: 1;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 15px;
+
+  background: white;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+  color: #0061ff;
+
+  transition: 0.3s;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+nav button:hover {
+  background: #0061ff;
+
+  color: white;
+}
+
+/* ===============================
+ CARD
+================================ */
+
+.card {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 22px;
+
+  margin-top: 20px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+  color: #0061ff;
+
+  margin-bottom: 25px;
+}
+
+/* ===============================
+ FILTER
+================================ */
+
+.filter-area {
+  display: flex;
+
+  gap: 12px;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+}
+
+.filter-area h3 {
+  margin-right: 10px;
+}
+
+.filter-area select {
+  flex: 1;
+
+  min-width: 200px;
+}
+
+/* ===============================
+ INPUT SELECT
+================================ */
+
+input,
+select {
+  padding: 13px 15px;
+
+  border-radius: 12px;
+
+  border: 1px solid #ddd;
+
+  margin-bottom: 12px;
+
+  outline: none;
+
+  font-size: 14px;
+}
+
+input:focus,
+select:focus {
+  border-color: #0061ff;
+
+  box-shadow: 0 0 8px rgba(0, 97, 255, 0.2);
+}
+
+/* ===============================
+ FORM TAMBAH
+================================ */
+
+.form-create {
+  background: #f5f9ff;
+
+  padding: 25px;
+
+  margin: 25px 0;
+
+  border-radius: 20px;
+
+  border-left: 5px solid #0061ff;
+}
+
+.form-create h3 {
+  color: #0061ff;
+
+  margin-bottom: 20px;
+}
+
+.form-create input,
+.form-create select {
+  width: 100%;
+}
+
+/* ===============================
+ BUTTON
+================================ */
+
+.btn {
+  padding: 11px 18px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+  color: white;
+
+  transition: 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background: #0061ff;
+}
+
+.btn-success {
+  background: #2ecc71;
+}
+
+.btn-danger {
+  background: #e74c3c;
+}
+
+/* ===============================
+ TABLE
+================================ */
+
+table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  margin-top: 25px;
+}
+
+thead {
+  background: #0061ff;
+}
+
+th {
+  padding: 15px;
+
+  color: white;
+
+  text-align: center;
+}
+
+td {
+  padding: 14px;
+
+  text-align: center;
+
+  border-bottom: 1px solid #eee;
+}
+
+tbody tr:hover {
+  background: #f4f9ff;
+}
+
+/* ===============================
+ STATUS
+================================ */
+
+.status {
+  padding: 8px 15px;
+
+  border-radius: 20px;
+
+  font-weight: bold;
+
+  display: inline-block;
+}
+
+.aman {
+  background: #d4edda;
+
+  color: #155724;
+}
+
+.menipis {
+  background: #fff3cd;
+
+  color: #856404;
+}
+
+.kosong {
+  background: #f8d7da;
+
+  color: #721c24;
+}
+
+/* ===============================
+ EDIT BOX
+================================ */
+
+.edit-box {
+  margin-top: 25px;
+
+  padding: 25px;
+
+  background: #fff8e7;
+
+  border-radius: 20px;
+
+  border-left: 5px solid #ff9800;
+}
+
+.edit-box h3 {
+  color: #ff9800;
+
+  margin-bottom: 15px;
+}
+
+/* ===============================
+ TRACKING
+================================ */
+
+.tracking-card {
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.timeline {
+  border-left: 4px solid #0061ff;
+
+  padding: 15px;
+
+  margin: 15px;
+
+  background: #f5f9ff;
+
+  border-radius: 10px;
+}
+
+/* ===============================
+ PACKAGE
+================================ */
+
+.package-box {
+  background: #e8f7ff;
+
+  padding: 20px;
+
+  border-radius: 15px;
+}
+
+/* ===============================
+ MODAL
+================================ */
+
+.modal-overlay {
+  position: fixed;
+
+  top: 0;
+
+  left: 0;
+
+  right: 0;
+
+  bottom: 0;
+
+  background: rgba(0, 0, 0, 0.5);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+.modal-box {
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  width: 380px;
+
+  text-align: center;
+}
+
+/* ===============================
+ RESPONSIVE
+================================ */
+
+@media (max-width: 900px) {
+  #app {
+    width: 95%;
+  }
+
+  nav {
+    flex-direction: column;
+  }
+
+  table {
+    display: block;
+
+    overflow-x: auto;
+  }
+  .filter-area {
+    display: grid;
+
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr auto;
+
+    gap: 15px;
+
+    background: #f5f9ff;
+
+    padding: 20px;
+
+    border-radius: 18px;
+
+    margin-top: 25px;
+  }
+
+  .filter-area h3 {
+    grid-column: 1/-1;
+
+    color: #0061ff;
+  }
+
+  .form-create {
+    margin-bottom: 25px;
+  }
+
+  .form-create button {
+    width: 200px;
+  }
+
+  @media (max-width: 900px) {
+    .filter-area {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+/* ===============================
+   PEMESANAN BAHAN AJAR
+
+.order-form {
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 25px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Judul pemesanan */
+
+.order-form h2 {
+  color: #0061ff;
+
+  margin-bottom: 25px;
+}
+
+/* Input pemesanan */
+
+.order-form input,
+.order-form select {
+  width: 100%;
+
+  padding: 14px;
+
+  margin-bottom: 15px;
+
+  border-radius: 12px;
+
+  border: 1px solid #ddd;
+}
+
+.order-form input:focus,
+.order-form select:focus {
+  outline: none;
+
+  border-color: #0061ff;
+
+  box-shadow: 0 0 8px rgba(0, 97, 255, 0.2);
+}
+
+/* Detail paket */
+
+.package-box {
+  margin-top: 25px;
+
+  padding: 25px;
+
+  background: #eef7ff;
+
+  border-radius: 20px;
+
+  border-left: 6px solid #0061ff;
+}
+
+.package-box h3 {
+  color: #0061ff;
+}
+
+.package-box p {
+  margin: 10px 0;
+}
+
+.package-box ul {
+  background: white;
+
+  padding: 15px 35px;
+
+  border-radius: 15px;
+}
+
+.package-box li {
+  margin: 8px 0;
+}
+
+/* Informasi pengiriman */
+
+.delivery-info {
+  background: #f6fff8;
+
+  padding: 15px;
+
+  margin-top: 20px;
+
+  border-radius: 15px;
+
+  border-left: 5px solid #2ecc71;
+}
+
+.delivery-info h4 {
+  color: #2ecc71;
+}
+
+/* Tombol simpan pesanan */
+
+.order-form .btn-success {
+  width: 200px;
+
+  margin-top: 20px;
+}
